@@ -1,0 +1,28 @@
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+backend/target/
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Configuraciones privadas
+application-local.properties
+application-local.yml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
